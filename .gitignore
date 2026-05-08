@@ -1,6 +1,16 @@
+# Never commit these
+*.tflite
+google-services.json
+local.properties
+*.keystore
+*.jks
+
+# Keep git scoped to this project only
+../
+
+# Standard Android ignores
 *.iml
 .gradle
-/local.properties
 /.idea/caches
 /.idea/libraries
 /.idea/modules.xml
@@ -12,5 +22,3 @@
 /captures
 .externalNativeBuild
 .cxx
-local.properties
-app/src/main/assets/cropguard_model.tflite
