@@ -1,0 +1,6 @@
+{
+  "model_version": "1.0.0",
+  "expected_sha256": "adeb3a898d41504ca8234e6d73112bd4d7844bda2291ab341cc4c1145479837d",
+  "input_normalization": "[-1, 1]",
+  "last_updated": "2026-05-07"
+}

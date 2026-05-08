@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#2d6a1f</color>
+    <color name="primary_dark">#1a4a0f</color>
+    <color name="toolbar_green">#1a3d0a</color>
+    <color name="toolbar_red">#7B1C1C</color>
+    <color name="toolbar_amber">#5a3d00</color>
+    <color name="disease_red">#E24B4A</color>
+    <color name="disease_bg">#FFF0F0</color>
+    <color name="healthy_green">#639922</color>
+    <color name="healthy_bg">#F0F9EB</color>
+    <color name="low_conf_amber">#EF9F27</color>
+    <color name="low_conf_bg">#FDF5E4</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_secondary">#F5F5F5</color>
+</resources>

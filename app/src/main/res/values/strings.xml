@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CropGuard</string>
+    <string name="app_tagline">Detect crop diseases instantly. Works without internet.</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_scan">Scan</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_profile">Profile</string>
+    <string name="common_back">Back</string>
+    <string name="common_retry">Retry</string>
+    <string name="common_ok">OK</string>
+    <string name="common_cancel">Cancel</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_get_started">Get started</string>
+    <string name="onboarding_start">Start using CropGuard</string>
+    <string name="onboarding_title_1">CropGuard</string>
+    <string name="onboarding_body_1">Detect crop diseases instantly. Works without internet.</string>
+    <string name="onboarding_title_2">Take a photo of your crop leaf</string>
+    <string name="onboarding_body_2">Point your phone at any sick leaf. CropGuard will tell you what disease it has and what to do.</string>
+    <string name="onboarding_title_3">Get instant results</string>
+    <string name="onboarding_body_3">See the disease name, how sure the AI is, and exactly what treatment to apply.</string>
+
+    <!-- Auth -->
+    <string name="auth_login_title">Welcome Back</string>
+    <string name="auth_login_subtitle">Sign in to your CropGuard account</string>
+    <string name="auth_login_button">Login</string>
+    <string name="auth_register_title">Create Account</string>
+    <string name="auth_register_button">Sign Up</string>
+    <string name="auth_forgot_password">Forgot Password?</string>
+    <string name="auth_continue_google">Continue with Google</string>
+    <string name="auth_continue_guest">Continue as Guest</string>
+    <string name="auth_no_account">No account?</string>
+    <string name="auth_error_invalid_email">Please enter a valid email address</string>
+    <string name="auth_error_password_short">Password must be at least 8 characters</string>
+    <string name="auth_error_required_field">This field is required</string>
+    <string name="auth_error_terms_required">You must accept the terms</string>
+    <string name="auth_biometrics_title">Use Biometrics</string>
+    <string name="auth_biometrics_subtitle">Sign in with fingerprint</string>
+    <string name="default_web_client_id">your-web-client-id.apps.googleusercontent.com</string>
+
+    <!-- Home -->
+    <string name="home_welcome">Welcome</string>
+    <string name="home_user_fallback">Farmer</string>
+    <string name="home_todays_tip">Today\'s tip</string>
+    <string name="home_what_to_do">What do you want to do?</string>
+    <string name="home_scan_now">Scan a leaf now</string>
+    <string name="home_gallery">Gallery</string>
+    <string name="home_history">History</string>
+    <string name="home_recent_scans">Recent scans</string>
+    <string name="home_see_all">See all history →</string>
+    <string name="home_stats_total_label">Total Scans</string>
+    <string name="home_stats_healthy_label">Healthy</string>
+    <string name="home_stats_diseased_label">Diseased</string>
+    <string name="home_farm_health">Farm Health Score</string>
+    <string name="home_achievements_button">🏆 View Achievements</string>
+
+    <!-- Achievements -->
+    <string name="achievements_title">Achievements</string>
+    <string name="achievements_subtitle">Earn badges by tracking your crops</string>
+    <string name="achievements_unlocked_label">%1$d of %2$s badges unlocked</string>
+    <string name="achievements_back">Back</string>
+    <string name="achievements_unlock_status">Unlocked</string>
+
+    <!-- Scanner -->
+    <string name="scanner_title">Scan crop leaf</string>
+    <string name="scanner_subtitle">Hold phone 20–30 cm from leaf</string>
+    <string name="scanner_tips_title">Tips for a good scan</string>
+    <string name="scanner_tip_1">Place leaf flat with good lighting</string>
+    <string name="scanner_tip_2">Capture the whole leaf in frame</string>
+    <string name="scanner_tip_3">Avoid blurry or dark photos</string>
+    <string name="scanner_gallery_button">Choose from gallery instead</string>
+    <string name="scanner_permission_rationale">CropGuard needs camera access to scan your crop leaves. Your photos stay on your phone.</string>
+    <string name="scanner_permission_allow">Allow</string>
+    <string name="scanner_permission_not_now">Not now</string>
+    <string name="scanner_permission_denied">Camera permission denied. Please enable it in Settings to scan leaves.</string>
+    <string name="scanner_open_settings">Open Settings</string>
+
+    <!-- Analysing -->
+    <string name="analysing_title">Analysing…</string>
+    <string name="analysing_subtitle">Do not move the phone</string>
+    <string name="analysing_running">Running AI analysis</string>
+    <string name="analysing_duration">This takes about 2–3 seconds</string>
+    <string name="analysing_processing">Processing image…</string>
+    <string name="analysing_almost_done">Almost done…</string>
+    <string name="analysing_taking_long">Taking a little longer…</string>
+    <string name="analysing_error">Something went wrong. Please try again.</string>
+
+    <!-- Result -->
+    <string name="result_disease_title">Disease detected</string>
+    <string name="result_disease_badge">Diseased</string>
+    <string name="result_what_to_do">What to do</string>
+    <string name="result_ai_confidence">AI confidence</string>
+    <string name="result_save">Save result</string>
+    <string name="result_scan_again">Scan again</string>
+    <string name="result_scan_another">Scan another</string>
+    <string name="result_disclaimer">This is an AI suggestion. Consult an agronomist for serious outbreaks.</string>
+    <string name="result_healthy_title">Leaf looks healthy!</string>
+    <string name="result_healthy_label">No disease found</string>
+    <string name="result_healthy_badge">Healthy</string>
+    <string name="result_healthy_body">Your crop leaf appears to be in good condition.</string>
+    <string name="result_healthy_tips_title">Keep your crop healthy</string>
+    <string name="result_low_conf_title">Could not identify clearly</string>
+    <string name="result_low_conf_subtitle">Image unclear</string>
+    <string name="result_low_conf_body">The AI is only %1$d%% confident. This may not be a crop leaf, or the photo is blurry or too dark.</string>
+    <string name="result_low_conf_guidance">Make sure the leaf fills the frame, is in focus, and there is enough light.</string>
+    <string name="result_try_again">Try again</string>
+    <string name="result_choose_gallery">Choose from gallery</string>
+    <string name="result_low_conf_badge">Uncertain</string>
+    <string name="result_loading">Loading result…</string>
+
+    <!-- History -->
+    <string name="history_title">Scan history</string>
+    <string name="history_subtitle">All your past detections</string>
+    <string name="history_filter_all">All</string>
+    <string name="history_filter_diseased">Diseased</string>
+    <string name="history_filter_healthy">Healthy</string>
+    <string name="history_empty_title">No scans yet</string>
+    <string name="history_empty_body">Scan your first crop leaf to get started.</string>
+    <string name="history_scan_leaf">Scan a leaf</string>
+    <string name="history_confidence">Confidence: %1$d%%</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_subtitle">App preferences</string>
+    <string name="settings_display">Display</string>
+    <string name="settings_large_text">Large text mode</string>
+    <string name="settings_show_confidence">Show confidence score</string>
+    <string name="settings_model_data">Model and Data</string>
+    <string name="settings_model_version">Model version</string>
+    <string name="settings_model_value">MobileNetV2 — v1.0.0</string>
+    <string name="settings_model_status">Up to date</string>
+    <string name="settings_supported_crops">Supported crops</string>
+    <string name="settings_crops_value">Maize, Tomato, Potato, Apple, Grape, and 9 others</string>
+    <string name="settings_clear_history">Clear scan history</string>
+    <string name="settings_clear_confirm_title">Clear all history?</string>
+    <string name="settings_clear_confirm_body">All your scan records will be permanently deleted.</string>
+    <string name="settings_clear_confirm_yes">Clear</string>
+    <string name="settings_clear_confirm_no">Cancel</string>
+    <string name="settings_about">About</string>
+    <string name="settings_about_app">About CropGuard</string>
+    <string name="settings_about_value">Version 1.0 · Built for farmers</string>
+    <string name="settings_disclaimer">AI suggestion only — not a replacement for professional agronomist advice.</string>
+
+    <!-- Profile -->
+    <string name="profile_pro_farmer">Pro Farmer</string>
+    <string name="profile_pro_farmer_details">You have achieved Pro Farmer status by maintaining healthy crops and regular scanning.</string>
+    <string name="profile_pro_farmer_badge_subtitle">Verified Account</string>
+    <string name="profile_farm_label">Farm Name</string>
+    <string name="profile_location_crops_line">%1$s · Growing %2$s</string>
+    <string name="profile_stat_scans">Scans</string>
+    <string name="profile_stat_health_score">Health Score</string>
+    <string name="profile_stat_diseases_caught">Diseases Caught</string>
+    <string name="profile_lifetime_stats">LIFETIME STATS</string>
+    <string name="profile_disease_library">Disease Library</string>
+    <string name="accessibility_profile_avatar">Profile avatar</string>
+
+    <!-- Advanced Features -->
+    <string name="feature_community_title">Farmer Community</string>
+    <string name="feature_treatment_title">Treatment Tracker</string>
+    <string name="feature_outbreak_map_title">Outbreak Map</string>
+    <string name="disease_library_title">Disease Library</string>
+    <string name="disease_library_subtitle">Learn about common crop diseases in Ghana</string>
+    
+    <string name="community_post_label">WHAT\'S ON YOUR MIND?</string>
+    <string name="community_post_placeholder">Share an update about your crops…</string>
+    <string name="community_post_button">Post Update</string>
+    
+    <string name="treatment_empty_title">No active treatments</string>
+    <string name="treatment_empty_body">Scan a diseased leaf to start tracking its treatment steps here.</string>
+    
+    <string name="outbreak_empty_title">No outbreaks reported</string>
+    <string name="outbreak_empty_body">Great news! There are no major disease outbreaks reported in your region currently.</string>
+    <string name="outbreak_map_summary">Summary of reported cases near you</string>
+    <string name="outbreak_map_hint">Map view available in next update</string>
+    <string name="outbreak_case_count">%1$d cases · %2$s risk</string>
+
+    <!-- Errors -->
+    <string name="error_unexpected">An unexpected error occurred. Please try again.</string>
+    <string name="error_no_internet">No internet connection. Using offline data.</string>
+
+    <!-- Daily Tips -->
+    <string-array name="daily_tips">
+        <item>Check maize leaves weekly for grey spots — early blight season starts soon.</item>
+        <item>Water tomato plants at the base to prevent leaf mold from spreading.</item>
+        <item>Remove yellowing leaves from potato plants immediately to slow disease spread.</item>
+        <item>Rotate your crops each season to reduce soil-borne disease buildup.</item>
+        <item>Inspect the underside of leaves — many diseases start there first.</item>
+        <item>Early morning is the best time to apply fungicide sprays.</item>
+        <item>Avoid overhead watering on tomatoes to prevent late blight conditions.</item>
+        <item>Healthy soil means healthy crops — test your soil pH regularly.</item>
+        <item>Space your maize plants well to improve airflow and reduce humidity.</item>
+        <item>After harvest, burn or bury infected crop residue — do not compost it.</item>
+    </string-array>
+</resources>

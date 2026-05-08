@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CropGuard</string>
+    <string name="app_tagline">Hwe wo nnobae yiedie ho. Eye adwuma a entia intanet.</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Fie</string>
+    <string name="nav_scan">Hwe mu</string>
+    <string name="nav_history">Abakosem</string>
+    <string name="nav_settings">Mpanyinnsiesie</string>
+    <string name="common_back">San ko akyi</string>
+
+    <!-- Scanner -->
+    <string name="scanner_title">Hwe nhaban no mu</string>
+    <string name="scanner_subtitle">Siesie wo fon no firi nhaban no ho kakra</string>
+    <string name="scanner_tips_title">Okwannyare a eye</string>
+    
+    <!-- Result -->
+    <string name="result_disease_title">Yahu yare bi</string>
+    <string name="result_disease_badge">Yare wom</string>
+    <string name="result_healthy_title">Nhaban yi ye!</string>
+    <string name="result_healthy_badge">Eye</string>
+    
+    <!-- Analysing -->
+    <string name="analysing_title">Yerehwe mu...</string>
+    <string name="analysing_running">AI no rehwe mu</string>
+
+    <!-- Daily Tips -->
+    <string-array name="daily_tips">
+        <item>Hwe wo mmoatia nhaban no nnawotwe biara.</item>
+        <item>Gu nsuo wo tomato ase, mma enka nhaban no.</item>
+        <item>Yi nhaban a eye akokɔsredeɛ no firi ho ntɛm.</item>
+    </string-array>
+</resources>
